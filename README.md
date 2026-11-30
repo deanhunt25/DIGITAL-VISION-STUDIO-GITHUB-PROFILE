@@ -1,82 +1,60 @@
-
-<!-- DIGITAL VISION STUDIO | GITHUB PROFILE -->
+<!-- Digital Vision Studio | GitHub README -->
 
 <h1 align="center">🚀 DIGITAL VISION STUDIO</h1>
 
-<h3 align="center">
-Graphic Advertising • Creative Technology • Apparel
-</h3>
+<h3 align="center">Graphic Advertising • Creative Technology • Apparel</h3>
 
-<p align="center">
-  <em>Where Vision Meets Creativity, Technology & Style.</em>
-</p>
+<p align="center"><em>Where Vision Meets Creativity, Technology &amp; Style.</em></p>
+<p align="center"><strong>Creativity. Innovation. Digital Possibility.</strong></p>
 
 ---
 
 ## 👋 Welcome to My Creative World!
 
-I'm a Digital Creator, Entrepreneur, and Founder of **Digital Vision Studio**.
+I'm a digital creator, entrepreneur, and founder of **Digital Vision Studio**. I combine creative design, technology, digital innovation, and entrepreneurship to develop visual experiences, products, and online opportunities.
 
-I combine creativity, technology, digital innovation, graphic advertising, and modern design to develop new ideas, digital experiences, and business solutions.
+My approach is built around three things: **collaborate, innovate, and create.**
 
-My mission is to transform creative visions into reality through technology, innovation, and collaboration.
+## 💡 What I'm Exploring & Building
 
-## 💡 What I'm Working On
-
-- 🎨 Graphic Design & Digital Advertising
-- 🤖 Artificial Intelligence & Creative Technology
-- 👕 Custom Apparel & Merchandise
-- 🛍️ E-commerce & Online Business Development
-- 🌐 Website Development & Digital Platforms
-- 📱 Digital Branding & Marketing
-- 💻 Exploring Software, GitHub & Development Tools
+- 🎨 **Graphic Advertising & Design** — visual concepts, digital artwork, and promotional creative.
+- 🤖 **Creative Technology & AI** — exploring tools that expand creative possibilities.
+- 👕 **Apparel & Custom Products** — original designs for clothing, accessories, and merchandise.
+- 🛍️ **E-commerce & Digital Business** — online storefronts, digital products, and business development.
+- 🌐 **Websites & Digital Platforms** — building and improving online experiences.
+- 📱 **Branding & Digital Marketing** — brand identity, content, and audience engagement.
+- 💻 **GitHub & Development** — learning, experimenting, and exploring software and development tools.
 
 ## 🏢 About Digital Vision Studio
 
-**Digital Vision Studio**
+**Digital Vision Studio** brings together:
 
-Graphic Advertising • Creative Technology • Apparel
+- Original digital artwork and visual concepts
+- Graphic advertising, branding, and promotional design
+- Custom apparel, accessories, and merchandise
+- Creative technology and AI-assisted workflows
+- E-commerce, online business, and digital products
+- Website and digital-platform development
 
-Our creative umbrella brings together:
-
-- Digital artwork and original designs
-- Custom clothing and accessories
-- Creative advertising and branding
-- Technology-driven solutions
-- E-commerce and digital products
+Our goal is to connect creativity and technology while making room for new ideas, collaborations, and opportunities.
 
 ## 🎯 Our Vision
 
-To collaborate, innovate, create, and build opportunities by bringing creativity and technology together.
+To transform ideas into meaningful creative work by bringing **vision, creativity, technology, and style** together.
 
-## 🤝 Collaboration
+## 🤝 Let's Collaborate
 
-I'm interested in connecting with:
+I'm interested in connecting with developers, designers, digital creators, technology and AI innovators, e-commerce professionals, and creative entrepreneurs. Let's exchange ideas and build something meaningful.
 
-- Developers
-- Graphic designers
-- Digital creators
-- Technology innovators
-- E-commerce professionals
-- Creative entrepreneurs
+## 🌐 Connect with Digital Vision Studio
 
-Let's collaborate and turn great ideas into something real!
-
-## 🌐 Connect With Digital Vision Studio
-
-**Website:**  
-https://dvsgraphicadscreativetechapparel.com
-
-**GitHub:**  
-https://github.com/
+- **Website:** [dvsgraphicadscreativetechapparel.com](https://dvsgraphicadscreativetechapparel.com)
+- **GitHub repository:** [Digital Vision Studio](https://github.com/deanhunt25/DIGITAL-VISION-STUDIO-GITHUB-PROFILE)
 
 ---
 
 <p align="center">
-  <strong> DIGITAL VISION STUDIO </strong>
-  <br>
-  Where Vision Meets Creativity, Technology & Style.
-  <br><br>
+  <strong>DIGITAL VISION STUDIO</strong><br>
+  <em>Where Vision Meets Creativity, Technology &amp; Style.</em><br><br>
   © 2026 Digital Vision Studio. All Rights Reserved.
 </p>
-
